@@ -1,5 +1,7 @@
 # Protein-Ligand Weight Visualization
 
+This repository packages one Agent Skill in the open [Agent Skills `SKILL.md` format](https://agentskills.io/specification). The skill is identified by the YAML frontmatter at the top of the root-level `SKILL.md`; its `name` matches the skill directory/repository name, and its `description` tells compatible agents when to use it.
+
 A reusable Codex Skill for visualizing protein-ligand structures with optional residue-level values mapped onto the protein surface. The values can come from attention, experiments, mutational effects, model scores, or another user-supplied source.
 
 ## What it does
